@@ -4,91 +4,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rafael Cestari | Portfolio 2026</title>
+    <title>Rafael Cestari | Full Stack Developer</title>
+    <meta name="description" content="Portfólio de Rafael Cestari — Desenvolvedor Full Stack especializado em Node.js, Laravel, React, TypeScript e soluções com IA.">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+    <!-- NAVBAR -->
     <nav class="navbar">
         <div class="container nav-content">
-            <div class="logo">RC<span class="gold">.</span></div>
+            <a href="#" class="logo">RC<span class="accent">.</span></a>
             <div class="nav-links">
-                <a href="#about" class="nav-link">Sobre</a>
-                <a href="#experience" class="nav-link">Experiência</a>
-                <a href="#projects" class="nav-link">Projetos</a>
-                <a href="https://wa.me/5518996466981" target="_blank" class="btn-gold">WHATSAPP</a>
+                <a href="#about" class="nav-link hide-mobile">Sobre</a>
+                <a href="#experience" class="nav-link hide-mobile">Experiência</a>
+                <a href="#projects" class="nav-link hide-mobile">Projetos</a>
+                <a href="#contact" class="nav-link hide-mobile">Contato</a>
+                <a href="https://wa.me/5518996466981" target="_blank" rel="noopener" class="btn-primary">WhatsApp</a>
             </div>
         </div>
     </nav>
 
+    <!-- HERO -->
     <header class="hero">
         <div class="container">
             <div class="hero-grid">
                 <div class="hero-text">
-                    <span class="status-tag">System Architect // 2026</span>
-                    <h1 class="main-title">Rafael <br> <span class="gold-text">Cestari</span></h1>
-                    <p class="hero-desc">
-                        Desenvolvedor <span class="white">Full Stack</span>. Especialista em Laravel, React e
-                        ecossistemas Mobile. Foco em alta performance e arquitetura limpa.
-                        <br><br>
-                        <span class="location-tag">📍 Presidente Epitácio, SP</span>
+                    <div class="availability-badge">
+                        <span class="dot"></span>
+                        Disponível para projetos & parcerias
+                    </div>
+                    <h1 class="main-title">
+                        Rafael <span class="accent">Cestari</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Desenvolvedor <span class="typing-target"></span>
                     </p>
+                    <p class="hero-desc">
+                        Construo aplicações web escaláveis, sistemas comerciais (PDV/ERP), APIs e integrações com Inteligência Artificial focadas em performance, código limpo e resultado real de negócio.
+                    </p>
+
                     <div class="hero-btns">
-                        <a href="https://wa.me/5518996466981" target="_blank" class="btn-gold">START PROJECT</a>
-                        <a href="#projects" class="btn-outline">VIEW OUTPUT</a>
+                        <a href="#projects" class="btn-primary">Ver Projetos</a>
+                        <a href="https://github.com/cestari15" target="_blank" rel="noopener" class="btn-outline">
+                            <i class="devicon-github-original"></i> GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/rafael-cestari-b68345347" target="_blank" rel="noopener" class="btn-outline">
+                            LinkedIn
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <span class="metric-value">3+</span>
+                            <span class="metric-label">Anos em TI & Negócios</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">Full Stack</span>
+                            <span class="metric-label">Web, APIs & IA</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-value">SP • BR</span>
+                            <span class="metric-label">Atuação Remota</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="hero-image-container">
-                    <div class="gold-frame"></div>
-                    <img src="./images/eu.jfif" alt="Rafael Cestari" class="hero-img">
-                    <div class="experience-badge">
-                        <span class="gold">3+</span> Anos na Tecnologia
+                <div class="hero-image-wrapper">
+                    <div class="image-card">
+                        <img src="./images/eu.jfif" alt="Rafael Cestari" class="hero-img">
+                        <div class="image-overlay">
+                            <span class="overlay-name">Rafael Cestari</span>
+                            <span class="overlay-role">ADS EAD • UniCesumar</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </header>
 
-    <section id="about" class="container">
+    <!-- SOBRE & STACK -->
+    <section id="about" class="container section">
+        <div class="section-header">
+            <span class="section-tag">01 // Perfil Técnico</span>
+            <h2 class="section-title">Formação & Stack</h2>
+        </div>
+
         <div class="about-grid">
-            <div class="about-card">
-                <h3>Formação_</h3>
-                <p>• ADS @ <span class="white">UNOESTE (2027)</span></p>
-                <p>• Técnico @ <span class="white">SENAI</span></p>
+            <div class="card formation-card">
+                <h3 class="card-title">Educação</h3>
+                <div class="edu-list">
+                    <div class="edu-item">
+                        <span class="edu-period">Atual • EAD</span>
+                        <h4>Análise e Desenvolvimento de Sistemas</h4>
+                        <p>UniCesumar — Graduação EAD</p>
+                    </div>
+                    <div class="edu-item">
+                        <span class="edu-period">Anterior • Transferido</span>
+                        <h4>Análise e Desenvolvimento de Sistemas</h4>
+                        <p>UNOESTE</p>
+                    </div>
+                    <div class="edu-item">
+                        <span class="edu-period">Concluído</span>
+                        <h4>Formação Técnica em TI</h4>
+                        <p>SENAI</p>
+                    </div>
+                </div>
+                <div class="location-box">
+                    <span class="location-label">Localização</span>
+                    <span class="location-value">Presidente Epitácio, São Paulo — Brasil</span>
+                </div>
             </div>
-            <div class="about-card full-stack-card">
-                <h3>Core Stack_</h3>
+
+            <div class="card stack-card">
+                <h3 class="card-title">Tecnologias & Ferramentas</h3>
                 <div class="tech-grid">
                     <div class="tech-group">
-                        <span class="tech-label">Backend & Runtime</span>
-                        <div class="tech-icons">
-                            <i class="devicon-nodejs-plain" title="Node.js"></i>
-                            <i class="devicon-php-plain" title="PHP"></i>
-                            <i class="devicon-laravel-plain" title="Laravel"></i>
-                            <i class="devicon-python-plain" title="Python"></i>
+                        <span class="tech-label">Backend & IA</span>
+                        <div class="tech-list">
+                            <span class="tech-pill"><i class="devicon-nodejs-plain"></i> Node.js</span>
+                            <span class="tech-pill"><i class="devicon-php-plain"></i> PHP</span>
+                            <span class="tech-pill"><i class="devicon-laravel-plain"></i> Laravel</span>
+                            <span class="tech-pill"><i class="devicon-python-plain"></i> Python / FastAPI</span>
                         </div>
                     </div>
 
                     <div class="tech-group">
-                        <span class="tech-label">Frontend & Mobile</span>
-                        <div class="tech-icons">
-                            <i class="devicon-react-original" title="React / React Native"></i>
-                            <i class="devicon-androidstudio-plain" title="Android Studio"></i>
-                            <i class="devicon-typescript-plain" title="TypeScript"></i>
-                            <i class="devicon-javascript-plain" title="JavaScript"></i>
+                        <span class="tech-label">Frontend & UI</span>
+                        <div class="tech-list">
+                            <span class="tech-pill"><i class="devicon-react-original"></i> React</span>
+                            <span class="tech-pill"><i class="devicon-typescript-plain"></i> TypeScript</span>
+                            <span class="tech-pill"><i class="devicon-javascript-plain"></i> JavaScript</span>
+                            <span class="tech-pill"><i class="devicon-tailwindcss-original"></i> Tailwind CSS</span>
                         </div>
                     </div>
 
                     <div class="tech-group">
-                        <span class="tech-label">Database & Tools</span>
-                        <div class="tech-icons">
-                            <i class="devicon-mysql-plain" title="MySQL"></i>
-                            <i class="devicon-git-plain" title="Git"></i>
-                            <i class="devicon-github-original" title="GitHub"></i>
+                        <span class="tech-label">Banco de Dados & Deploy</span>
+                        <div class="tech-list">
+                            <span class="tech-pill"><i class="devicon-mysql-plain"></i> MySQL</span>
+                            <span class="tech-pill"><i class="devicon-sqlite-plain"></i> SQLite</span>
+                            <span class="tech-pill"><i class="devicon-git-plain"></i> Git / GitHub</span>
+                            <span class="tech-pill"><i class="devicon-vercel-original"></i> Vercel</span>
                         </div>
                     </div>
                 </div>
@@ -96,130 +157,237 @@
         </div>
     </section>
 
-    <section id="experience" class="container">
-        <h2 class="section-label">// Experiência Profissional</h2>
-
-        <div class="exp-item">
-            <div class="exp-header">
-                <span class="exp-year">2025 — 2026</span>
-                <h3 class="white">Lava Jato do Bebezão</h3>
-            </div>
-            <div class="exp-subheader">Auxiliar Administrativo & TI</div>
-            <p class="exp-desc">Gestão administrativa e suporte tecnológico, otimizando fluxos operacionais e mantendo a
-                infraestrutura digital.</p>
-            <div class="exp-tags">
-                <span>#AdmFlow</span> <span>#TechSupport</span> <span>#Management</span>
-            </div>
+    <!-- EXPERIÊNCIA -->
+    <section id="experience" class="container section">
+        <div class="section-header">
+            <span class="section-tag">02 // Trajetória</span>
+            <h2 class="section-title">Experiência Profissional</h2>
         </div>
 
-        <div class="exp-item">
-            <div class="exp-header">
-                <span class="exp-year">2023 — 2024</span>
-                <h3 class="white">Atvos</h3>
-            </div>
-            <div class="exp-subheader">Jovem Aprendiz em TI</div>
-            <p class="exp-desc">Suporte técnico e processos de TI em ambiente enterprise, com foco em infraestrutura e
-                atendimento especializado.</p>
-            <div class="exp-tags">
-                <span>#EnterpriseTI</span> <span>#Infrastructure</span> <span>#Learning</span>
-            </div>
+        <div class="timeline">
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content card">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-company">IGD</h3>
+                            <span class="exp-role">Closer de Vendas High-Ticket (Remoto / PJ)</span>
+                        </div>
+                        <span class="exp-period active">Nov 2026 — Atual</span>
+                    </div>
+                    <p class="exp-desc">
+                        Atuação no ecossistema Fórmula de Lançamento com fechamento consultivo de alto valor, diagnóstico estratégico de clientes, negociação e foco consistente em metas e conversão.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">High-Ticket Sales</span>
+                        <span class="tag">Negociação</span>
+                        <span class="tag">CRM</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content card">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-company">NextCell Celulares e Informática</h3>
+                            <span class="exp-role">Vendas, Avaliação Técnica & E-commerce</span>
+                        </div>
+                        <span class="exp-period">2026</span>
+                    </div>
+                    <p class="exp-desc">
+                        Operação de vendas presenciais e digitais, avaliação técnica de smartphones, gestão de anúncios e desenvolvimento de sistema interno de PDV e controle de estoque.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">E-commerce</span>
+                        <span class="tag">PDV & Estoque</span>
+                        <span class="tag">Operações</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content card">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-company">Lava Jato do Bebezão</h3>
+                            <span class="exp-role">Auxiliar Administrativo & TI</span>
+                        </div>
+                        <span class="exp-period">2025 — 2026</span>
+                    </div>
+                    <p class="exp-desc">
+                        Gestão administrativa e suporte tecnológico, otimizando fluxos operacionais, atendimento e manutenção da infraestrutura digital da empresa.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Gestão Operacional</span>
+                        <span class="tag">Suporte TI</span>
+                        <span class="tag">Processos</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content card">
+                    <div class="exp-header">
+                        <div>
+                            <h3 class="exp-company">Atvos</h3>
+                            <span class="exp-role">Jovem Aprendiz em Tecnologia da Informação</span>
+                        </div>
+                        <span class="exp-period">2023 — 2024</span>
+                    </div>
+                    <p class="exp-desc">
+                        Suporte técnico e rotinas de TI em ambiente corporativo de grande porte, com foco em infraestrutura, organização de ativos e atendimento interno.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">TI Corporativa</span>
+                        <span class="tag">Infraestrutura</span>
+                        <span class="tag">Service Desk</span>
+                    </div>
+                </div>
+            </article>
         </div>
     </section>
 
-
-    <section id="projects" class="container">
-        <h2 class="section-label">// Projetos Selecionados</h2>
+    <!-- PROJETOS -->
+    <section id="projects" class="container section">
+        <div class="section-header">
+            <span class="section-tag">03 // Portfólio</span>
+            <h2 class="section-title">Projetos em Destaque</h2>
+        </div>
 
         <div class="projects-grid">
-            <a href="https://github.com/cestari15/economia.git" target="_blank" class="project-card advanced">
-                <div class="project-header">
-                    <span class="project-level">AVANÇADO</span>
-                    <i class="devicon-github-original"></i>
+            <a href="https://github.com/cestari15" target="_blank" rel="noopener" class="card project-card featured">
+                <div class="project-top">
+                    <span class="project-badge">Full Stack & IA</span>
+                    <i class="devicon-github-original project-icon"></i>
                 </div>
-                <h3>Gerenciador de Despesas</h3>
-                <p>Software robusto para controle financeiro doméstico com análise de dados e fluxos de caixa.</p>
-                <div class="project-tags">#Laravel #MySQL #Finance</div>
+                <h3>Cronos</h3>
+                <p>Aplicação web de finanças pessoais com autenticação segura, controle de transações, metas, anotações e insights de investimento assistidos por IA.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Vercel</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
+                </div>
             </a>
 
-            <a href="https://github.com/cestari15/chat_bot.git" target="_blank" class="project-card ia">
-                <div class="project-header">
-                    <span class="project-level">IA GENERATIVA</span>
-                    <i class="devicon-github-original"></i>
+            <a href="https://github.com/cestari15" target="_blank" rel="noopener" class="card project-card featured">
+                <div class="project-top">
+                    <span class="project-badge">Plataforma SaaS</span>
+                    <i class="devicon-github-original project-icon"></i>
+                </div>
+                <h3>Onity</h3>
+                <p>Plataforma multi-perfil de coaching fitness (personal trainer, aluno, nutricionista e admin) com assistente de IA para treinos e macros.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">React</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Laravel</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/cestari15" target="_blank" rel="noopener" class="card project-card">
+                <div class="project-top">
+                    <span class="project-badge">Sistema Comercial</span>
+                    <i class="devicon-github-original project-icon"></i>
+                </div>
+                <h3>PDV & Estoque (CestariFishing)</h3>
+                <p>Sistema de Frente de Caixa e controle de inventário em tempo real desenvolvido para operação real de varejo e e-commerce.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">PHP</span>
+                        <span class="tag">Laravel</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/cestari15" target="_blank" rel="noopener" class="card project-card">
+                <div class="project-top">
+                    <span class="project-badge">B2B / Logística</span>
+                    <i class="devicon-github-original project-icon"></i>
+                </div>
+                <h3>Gestão de Frotas & OS</h3>
+                <p>Sistema web para controle de ordens de serviço, faturamento e conferência de faturas em PDF com perfis para gestores e operadores.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PDF</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
+                </div>
+            </a>
+
+            <a href="https://github.com/cestari15/chat_bot.git" target="_blank" rel="noopener" class="card project-card">
+                <div class="project-top">
+                    <span class="project-badge">IA Generativa</span>
+                    <i class="devicon-github-original project-icon"></i>
                 </div>
                 <h3>Smart Chat Bot</h3>
-                <p>Implementação de inteligência artificial para automação de conversas e respostas inteligentes.</p>
-                <div class="project-tags">#NodeJS #AI #Automation</div>
+                <p>Chatbot full-stack para automação de conversas e respostas contextuais integrando LangChain e API do Google Gemini.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">React</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">LangChain</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
+                </div>
             </a>
 
-            <a href="https://github.com/cestari15/giovanna_lanches.git" target="_blank" class="project-card medium">
-                <div class="project-header">
-                    <span class="project-level">MÉDIO</span>
-                    <i class="devicon-github-original"></i>
+            <a href="https://github.com/cestari15/economia.git" target="_blank" rel="noopener" class="card project-card">
+                <div class="project-top">
+                    <span class="project-badge">Sistema Web</span>
+                    <i class="devicon-github-original project-icon"></i>
                 </div>
-                <h3>Giovanna Lanches</h3>
-                <p>Sistema completo para gestão de pedidos e operações de lanchonete.</p>
-                <div class="project-tags">#FullStack #WebSystem</div>
-            </a>
-
-            <a href="https://github.com/cestari15/ChapaHalls.git" target="_blank" class="project-card basic">
-                <div class="project-header">
-                    <span class="project-level">MOBILE BÁSICO</span>
-                    <i class="devicon-github-original"></i>
+                <h3>Gerenciador de Despesas</h3>
+                <p>Software para controle financeiro doméstico com categorização de gastos, análise de dados e fluxo de caixa.</p>
+                <div class="project-footer">
+                    <div class="tag-row">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                    <span class="project-link-text">Ver código →</span>
                 </div>
-                <h3>Chapa Halls</h3>
-                <p>Aplicação mobile inicial focada em interface de usuário e navegação simples.</p>
-                <div class="project-tags">#ReactNative #AndroidStudio</div>
             </a>
         </div>
     </section>
 
-    <footer class="footer-minimal">
-        <div class="container footer-main">
-            <span class="copyright">© 2026 <span class="white">RAFAEL CESTARI</span></span>
+    <!-- CONTATO / CTA -->
+    <section id="contact" class="container section">
+        <div class="card cta-card">
+            <span class="section-tag">04 // Contato</span>
+            <h2>Vamos construir seu próximo projeto?</h2>
+            <p>Aberto para desenvolvimento de sistemas sob medida, consultoria técnica e oportunidades remotas.</p>
+            <div class="cta-btns">
+                <a href="https://wa.me/5518996466981" target="_blank" rel="noopener" class="btn-primary">Chamar no WhatsApp</a>
+                <a href="https://linkedin.com/in/rafael-cestari-b68345347" target="_blank" rel="noopener" class="btn-outline">Conectar no LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <span class="copyright">© 2026 <strong>Rafael Cestari</strong>. Todos os direitos reservados.</span>
             <div class="social-links">
-                <a href="https://github.com/cestari15" target="_blank">GITHUB</a>
-                <a href="https://linkedin.com/in/rafael-cestari-b68345347" target="_blank">LINKEDIN</a>
-                <a href="https://wa.me/5518996466981" target="_blank" class="gold-link">WHATSAPP</a>
+                <a href="https://github.com/cestari15" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://linkedin.com/in/rafael-cestari-b68345347" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://wa.me/5518996466981" target="_blank" rel="noopener" class="accent">WhatsApp</a>
             </div>
         </div>
     </footer>
 
-
-    <script>
-    // Efeito de Digitação no Hero
-    const text = document.querySelector(".white-text");
-    const phrases = ["Full Stack", "Laravel Expert", "Mobile Dev", "Node.js Specialist"];
-    let i = 0;
-    let j = 0;
-    let currentPhrase = [];
-    let isDeleting = false;
-
-    function loop() {
-        text.innerHTML = currentPhrase.join("");
-        if (i < phrases.length) {
-            if (!isDeleting && j <= phrases[i].length) {
-                currentPhrase.push(phrases[i][j]);
-                j++;
-            }
-            if (isDeleting && j <= phrases[i].length) {
-                currentPhrase.pop(phrases[i][j]);
-                j--;
-            }
-            if (j == phrases[i].length) {
-                isDeleting = true;
-            }
-            if (isDeleting && j === 0) {
-                currentPhrase = [];
-                isDeleting = false;
-                i++;
-                if (i == phrases.length) i = 0;
-            }
-        }
-        setTimeout(loop, isDeleting ? 50 : 150);
-    }
-    loop();
-</script>
-
+    <script src="script.js"></script>
 </body>
 
 </html>
